@@ -73,4 +73,6 @@ The baseline model performed slightly better than Linear Regression on the test 
 
 This project helped me understand financial data analysis, data visualization, time-series features, and basic machine learning using Python.
 
+
 The results show why comparing machine learning models against simple baselines is important.
+
