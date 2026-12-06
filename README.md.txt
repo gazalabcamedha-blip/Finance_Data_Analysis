@@ -57,3 +57,20 @@ This project is for educational purposes only. Stock price predictions are not f
 Author
 
 Finance Data Analysis Project
+
+## Model Evaluation
+
+Two prediction methods were compared:
+
+| Model | Mean Absolute Error (MAE) |
+|---|---:|
+| Baseline | 25.24 |
+| Linear Regression | 25.90 |
+
+The baseline model performed slightly better than Linear Regression on the test dataset.
+
+## Conclusion
+
+This project helped me understand financial data analysis, data visualization, time-series features, and basic machine learning using Python.
+
+The results show why comparing machine learning models against simple baselines is important.
